@@ -1,1 +1,1 @@
-ffveffef
+$ sudo gedit ~/.bashrc
