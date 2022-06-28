@@ -1,1 +1,1 @@
-$ sudo gedit ~/.bashrc
+DGIST Donghyeon Choi
