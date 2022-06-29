@@ -8,3 +8,13 @@ source ~/.bashrc
 conda
 conda create -n {virtual name} python=3.8 -y
 ~~~
+
+#conda virtual
+
+~~~linux
+#create new virtual
+conda create -n {virtual name} python=3.8 -y
+
+#info virtual
+conda info --envs
+~~~
