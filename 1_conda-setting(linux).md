@@ -9,7 +9,7 @@ conda
 conda create -n {virtual name} python=3.8 -y
 ~~~
 
-#conda virtual
+# conda virtual
 
 ~~~linux
 #create new virtual
