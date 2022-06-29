@@ -18,4 +18,7 @@ conda create -n {virtual name} python=3.8 -y
 
 #info virtual
 conda info --envs
+
+#clone
+conda create -n [env-name] --clone [src-env-name]
 ~~~
