@@ -10,6 +10,7 @@ conda create -n {virtual name} python=3.8 -y
 ~~~
 
 # conda virtual
+https://yganalyst.github.io/pythonic/anaconda_env_1/
 
 ~~~linux
 #create new virtual
