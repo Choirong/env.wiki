@@ -22,3 +22,14 @@ conda info --envs
 #clone
 conda create -n [env-name] --clone [src-env-name]
 ~~~
+
+# conda base deactivate
+~~~linux
+# conda 자동 활성화 False
+conda config --set auto_activate_base False
+source ~/.bashrc
+
+# conda 자동 활성화 True
+$ conda config --set auto_activate_base True
+$ source ~/.bashrc
+~~~
