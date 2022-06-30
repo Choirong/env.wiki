@@ -27,3 +27,6 @@ http://www.ctplex.com/tech/ros/ros-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%9A%94%EC%95%B
 ~~~shell
 roslaunch gazebo_ros empty_world.launch
 ~~~
+
+# create a workspace for catkin
+http://wiki.ros.org/catkin/Tutorials/create_a_workspace
