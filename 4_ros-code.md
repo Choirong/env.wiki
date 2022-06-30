@@ -5,7 +5,7 @@ https://adioshun.gitbooks.io/ros_autoware/content/Fundamentals/catkin-make.html
 First, you must have to catkin_make instead of catkin_build 
 
 ~~~shell
-$ mkdir ~/catkin_ws
+mkdir ~/catkin_ws
 $ mkdir ~/catkin_ws/src
 $ cd ~/catkin_ws/src
 $ git clone https://github.com/robopeak/rplidar_ros
