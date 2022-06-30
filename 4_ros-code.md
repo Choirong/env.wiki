@@ -30,3 +30,6 @@ roslaunch gazebo_ros empty_world.launch
 
 # create a workspace for catkin
 http://wiki.ros.org/catkin/Tutorials/create_a_workspace
+
+# When you got error with catkin_make
+I can't solve this problem. But it worked well with new 'catkin_ws1'
