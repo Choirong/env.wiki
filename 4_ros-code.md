@@ -21,3 +21,9 @@ $ roslaunch {rplidar_ros} {view_rplidar.launch}
 # ros code
 https://happyobo.github.io/ros/ros6-post/
 http://www.ctplex.com/tech/ros/ros-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%9A%94%EC%95%BD/
+
+# ros gazebo
+
+~~~shell
+roslaunch gazebo_ros empty_world.launch
+~~~
