@@ -1,2 +1,16 @@
 # catkin code
 https://adioshun.gitbooks.io/ros_autoware/content/Fundamentals/catkin-make.html
+
+# ros pkg problem
+~~~linux
+$ mkdir ~/catkin_ws
+$ mkdir ~/catkin_ws/src
+$ cd ~/catkin_ws/src
+$ git clone https://github.com/robopeak/rplidar_ros
+$ cd ~/catkin_ws
+$ ls -l /dev/ttyUSB0
+$ sudo chmod 666 /dev/ttyUSB0
+$ catkin_make rplidarNode
+$ source ~/catkin_ws/devel/setup.bash
+$ roslaunch rplidar_ros view_rplidar.launch
+~~~
