@@ -33,3 +33,6 @@ http://wiki.ros.org/catkin/Tutorials/create_a_workspace
 
 # When you got error with catkin_make
 I can't solve this problem. But it worked well with new 'catkin_ws1'
+
+# Care when you use catkin_init_workspace
+https://robertchoi.gitbook.io/ros/install
