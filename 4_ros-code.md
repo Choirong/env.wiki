@@ -2,7 +2,7 @@
 https://adioshun.gitbooks.io/ros_autoware/content/Fundamentals/catkin-make.html
 
 # ros pkg problem
-~~~bash
+~~~shell
 $ mkdir ~/catkin_ws
 $ mkdir ~/catkin_ws/src
 $ cd ~/catkin_ws/src
