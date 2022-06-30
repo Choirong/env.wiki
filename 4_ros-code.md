@@ -17,3 +17,6 @@ $ source ~/catkin_ws/devel/setup.bash
 $ roscd {rplidar_ros}
 $ roslaunch {rplidar_ros} {view_rplidar.launch}
 ~~~
+
+# ros code
+https://happyobo.github.io/ros/ros6-post/
