@@ -36,3 +36,16 @@ I can't solve this problem. But it worked well with new 'catkin_ws1'
 
 # Care when you use catkin_init_workspace
 https://robertchoi.gitbook.io/ros/install
+
+# rospy.Subscriber
+rospy.Subscriber('<topic-name>',<message_type>, callback)
+
+~~~python
+rospy.Subscriber('/customizableTable/Cuboid', Vector3, callback)
+~~~
+
+If you wanna know <message_type>
+~~~shell
+rostopic info {topic_name}
+~~~
+And example 'from geometry_msgs import Vector3
