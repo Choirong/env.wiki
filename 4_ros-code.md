@@ -49,3 +49,6 @@ If you wanna know <message_type>
 rostopic info {topic_name}
 ~~~
 And example 'from geometry_msgs import Vector3
+
+# python rostopic publisher
+https://stackoverflow.com/questions/70070413/is-this-the-right-way-to-publish-msg-to-the-topic
