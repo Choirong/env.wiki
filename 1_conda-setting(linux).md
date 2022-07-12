@@ -33,3 +33,9 @@ source ~/.bashrc
 $ conda config --set auto_activate_base True
 $ source ~/.bashrc
 ~~~
+
+# conda env list check / remove
+~~~linux
+conda info --env
+conda remove -n {env_name} --all
+~~~
