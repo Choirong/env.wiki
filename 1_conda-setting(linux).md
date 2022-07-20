@@ -40,9 +40,10 @@ conda info --env
 conda remove -n {env_name} --all
 ~~~
 
-#
+# conda and pip list check
 ~~~linux
 pip freeze  #check all packages in anaconda with version
 pip install tensorflow   #install stable version tensorflow
-
+conda list  #Like galaxy store
+pip list    #Like apple store
 ~~~
