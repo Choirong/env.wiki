@@ -39,3 +39,10 @@ $ source ~/.bashrc
 conda info --env
 conda remove -n {env_name} --all
 ~~~
+
+#
+~~~linux
+pip freeze  #check all packages in anaconda with version
+pip install tensorflow   #install stable version tensorflow
+
+~~~
