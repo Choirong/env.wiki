@@ -31,4 +31,16 @@ for i in range(1000):
 env.close()
 ~~~
 
-# cuda
+# SB3 doesn't work problem
+Error:
+runtimeerror: cuda error: no kernel image is available for execution on the device
+CUDA kernel errors might be asynchronously reported at some other API call,so the stacktrace below might be incorrect.
+CUDA launch blocking 1
+
+How solve it:
+https://pytorch.org/get-started/locally/
+enter this site and set compute platform same as my computer(You can check your cuda version with "nvidia-smi")
+and then I ran this code at shell
+~~~shell
+conda install pytorch torchvision torchaudio cudatoolkit=11.6 -c pytorch -c conda-forge
+~~~
